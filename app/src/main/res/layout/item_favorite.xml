@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    android:elevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvFavQuote"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="\"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="4"
+            android:ellipsize="end"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnDelete"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <TextView
+            android:id="@+id/tvFavAuthor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="— Steve Jobs"
+            android:textSize="14sp"
+            android:textColor="#444444"
+            android:paddingTop="8dp"
+            app:layout_constraintStart_toStartOf="@id/tvFavQuote"
+            app:layout_constraintTop_toBottomOf="@id/tvFavQuote"
+            app:layout_constraintEnd_toStartOf="@+id/btnDelete" />
+
+        <TextView
+            android:id="@+id/tvFavTimestamp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Saved Just now"
+            android:textSize="12sp"
+            android:textColor="#777777"
+            android:paddingTop="6dp"
+            app:layout_constraintStart_toStartOf="@id/tvFavQuote"
+            app:layout_constraintTop_toBottomOf="@id/tvFavAuthor"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnDelete" />
+
+        <ImageButton
+            android:id="@+id/btnDelete"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_delete"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

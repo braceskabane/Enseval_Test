@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_purple">#6A3CC1</color>
+    <color name="primary_purple_dark">#4E2A8F</color>
+    <color name="primary_purple_light">#A78BFA</color>
+    <color name="secondary_pink">#F5D4EC</color>
+    <color name="secondary_pink_light">#F8E6F4</color>
+    <color name="background">#FCEFFE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error_red">#D9534F</color>
+    <color name="icon_tint">#6A3CC1</color>
+    <color name="text_primary">#1E1E1E</color>
+    <color name="text_secondary">#757575</color>
+    <color name="bg_soft_pink">#F8ECF6</color>
+    <color name="purple_primary">#694ba5</color>
+    <color name="purple_soft">#CFA7E6</color>
+    <color name="purple_medium">#e6dcfa</color>
+    <color name="purple_semi_transparent">#80D0BCFF</color>
+    <color name="error_banner">#FFE1E1</color>
+    <color name="error_red_alt">#B00020</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_black">#000000</color>
+    <color name="text_gray">#666666</color>
+
+</resources>
